@@ -3,63 +3,145 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#08743f">
-<meta name="description" content="Kaydka Xeerarka Somaliland">
+<meta name="theme-color" content="#075b37">
 <title>Kaydka Xeerarka Somaliland</title>
 <style>
-:root{--green:#08743f;--deep:#064b32;--bright:#10a64b;--pale:#eaf7ee;--paper:#f1faf5;--ink:#102b20;--muted:#61766b;--line:#dcebe1;--gold:#f2d34f;--red:#a52c35;--shadow:0 7px 22px #064b3214}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding-bottom:88px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink)}button,input,select,textarea{font:inherit}.wrap{max-width:1100px;margin:auto}
-header{position:relative;overflow:hidden;color:#fff;padding:20px 16px 34px;background:radial-gradient(circle at 90% 10%,#22b85b 0,transparent 35%),linear-gradient(120deg,#034b2e,#078b43 58%,#064b32)}header:after{content:"";position:absolute;left:-8%;right:-8%;bottom:-38px;height:65px;background:var(--paper);border-radius:50% 50% 0 0/45% 45% 0 0}.hero{display:flex;align-items:center;gap:14px;position:relative;z-index:1}.emblem{width:82px;height:82px;flex:0 0 82px;border:2px solid #f5dc68;border-radius:24px;display:grid;place-items:center;background:#ffffff12;font-size:48px;box-shadow:0 6px 20px #003d2855}.brand{font-size:12px;font-weight:850;letter-spacing:1px;color:#ffe45b;text-transform:uppercase}h1{font-size:clamp(24px,6vw,39px);line-height:1.08;margin:5px 0 7px;font-weight:900}.sub{margin:0;color:#e5fff0;font-style:italic;font-size:13px}.flagline{display:flex;align-items:center;gap:7px;margin-top:10px;font-size:12px;color:#effff4}
-main{max-width:1100px;margin:-7px auto 24px;padding:0 13px;position:relative;z-index:2}.searchbox{display:flex;align-items:center;gap:8px;background:white;border:1px solid var(--line);border-radius:25px;padding:7px 8px 7px 15px;box-shadow:var(--shadow)}.searchbox input{flex:1;min-width:0;border:0;outline:0;margin:0;padding:11px 3px;background:transparent;font-size:15px}.searchicon{font-size:23px;color:var(--deep)}.searchlabel{background:linear-gradient(135deg,var(--bright),var(--deep));color:white;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:21px}
-.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:22px 2px 11px;gap:10px}h2{font-size:19px;margin:0;color:var(--deep)}.count,.meta,.status{font-size:12px;color:var(--muted)}.categories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.cat{min-width:0;min-height:92px;border:1px solid var(--line);background:#fff;border-radius:17px;padding:10px 4px;text-align:center;color:var(--deep);font:700 11px/1.25 system-ui;cursor:pointer;box-shadow:0 5px 14px #064b3210;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}.cat .ico{font-size:25px;line-height:1.1}.cat.active{background:linear-gradient(145deg,#13a94e,#06723d);border-color:#0b8d45;color:#fff;box-shadow:0 7px 16px #08743f35}.morecats{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px;padding:10px;background:#e8f5ec;border:1px solid var(--line);border-radius:16px}.morecats .cat{min-height:42px;flex:1 1 115px;padding:8px;border-radius:12px;box-shadow:none}.morecats .cat .ico{font-size:17px}.hidden{display:none!important}
-.feature{display:flex;align-items:center;gap:14px;margin-top:19px;padding:15px;background:linear-gradient(110deg,#fff,#f4fff7);border:1px solid var(--line);border-radius:23px;box-shadow:var(--shadow)}.pdficon{width:82px;height:88px;flex:0 0 82px;border-radius:18px;background:linear-gradient(145deg,#17b94c,#006b35);display:grid;place-items:center;color:#fff;font-size:42px}.feature h2{font-size:18px;color:#14251c}.feature p{margin:5px 0 9px;font-size:13px;color:var(--muted)}.feature .btn{padding:9px 13px}
-.listpanel{background:#fff;border:1px solid #e6f0e9;border-radius:23px;padding:15px 12px;margin-top:18px;box-shadow:var(--shadow)}.listintro{display:flex;align-items:center;gap:11px;padding:4px 4px 14px}.listicon{font-size:34px;color:var(--green)}.listintro h2{font-size:21px}.listintro p{margin:4px 0 0;color:var(--muted);font-size:12px}.pill{margin-left:auto;background:#c9f4d2;color:#075c32;border-radius:30px;padding:8px 11px;font-weight:750;font-size:12px;white-space:nowrap}.docs{display:grid;gap:10px}.doc{background:#fff;border:1px solid var(--line);border-radius:17px;padding:14px;box-shadow:0 4px 14px #064b3210}.doc h3{font-size:16px;line-height:1.3;margin:0 0 6px;color:#102b20}.desc{font-size:13px;line-height:1.5;color:#34483e;margin:8px 0}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}a.btn,button.btn{border:0;border-radius:11px;padding:11px 14px;text-decoration:none;font:700 13px system-ui;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}.primary{background:linear-gradient(100deg,#0b9a45,#064b32);color:white}.secondary{background:#eaf5ed;color:var(--deep)}.danger{background:#8b2929;color:white}.empty{background:#f5faf6;border:1px dashed #c8dfcf;border-radius:14px;padding:20px;color:var(--muted);text-align:center}.notice{margin-top:15px;padding:13px;border-radius:14px;background:#e1f7e8;color:#075c32;font-size:12px;line-height:1.5}
-.admin{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-top:18px;box-shadow:var(--shadow)}.admin h2{font-size:18px}.adminhead{display:flex;justify-content:space-between;gap:8px;align-items:center}.admin input,.admin select,.admin textarea{width:100%;padding:12px;border:1px solid #d8e7dc;border-radius:11px;font:inherit;font-size:14px;margin:5px 0 9px;background:#fff;color:var(--ink)}.admin input[type=checkbox]{width:auto;margin-right:6px}.admin label{font-size:13px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.formgrid .wide{grid-column:1/-1}.adminhint{margin:5px 0 12px;font-size:12px;color:var(--muted)}
-footer{text-align:center;color:var(--deep);font-size:12px;padding:22px 12px 28px}footer .star{font-size:23px;color:var(--green)}footer .motto{font-style:italic;margin-top:6px}.bottomnav{position:fixed;z-index:10;bottom:0;left:0;right:0;padding:8px 8px calc(8px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:linear-gradient(110deg,#034b2e,#087b3c);box-shadow:0 -5px 20px #003d2825}.navbtn{border:0;background:transparent;color:#eaffef;border-radius:15px;padding:7px 2px 5px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:750;cursor:pointer}.navbtn .navico{font-size:22px}.navbtn.active{background:#0baa36;color:white}.adminstatus{font-size:12px;margin-top:8px;color:var(--deep)}
-@media(max-width:390px){.categories{gap:5px}.cat{font-size:10px;min-height:85px}.cat .ico{font-size:22px}.emblem{width:68px;height:68px;flex-basis:68px;font-size:40px}.brand{font-size:10px}.listintro h2{font-size:19px}.pdficon{width:68px;flex-basis:68px;height:75px;font-size:35px}.formgrid{grid-template-columns:1fr}}
-@media(min-width:700px){body{padding-bottom:0}.categories{grid-template-columns:repeat(5,minmax(0,1fr))}.doc{padding:19px}.listpanel{padding:22px}.bottomnav{position:static;max-width:700px;margin:10px auto 0;border-radius:18px}.wrap{padding-left:10px;padding-right:10px}}
+:root{--green:#087343;--deep:#064b30;--gold:#d6ad48;--ink:#17251e;--muted:#718078;--paper:#f5f8f5;--line:#e4ebe5;--white:#fff;--red:#b83232;--shadow:0 12px 32px rgba(9,55,34,.09)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:88px}button,input,select,textarea{font:inherit}button{cursor:pointer}.hero{background:linear-gradient(135deg,#075331,#0b8750);color:#fff;padding:22px 18px 28px;border-radius:0 0 26px 26px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-120px;box-shadow:0 0 0 24px #ffffff0b,0 0 0 48px #ffffff08}.topline{display:flex;align-items:center;gap:13px;position:relative;z-index:1}.seal{width:54px;height:54px;border:2px solid var(--gold);border-radius:16px;display:grid;place-items:center;font-size:30px;background:#ffffff12}.brand{font-weight:800;font-size:18px;line-height:1.25}.subbrand{font-size:12px;color:#d8eee2;margin-top:4px}.flag{display:flex;gap:4px;margin-top:16px;align-items:center}.flag span{height:5px;width:33px;border-radius:8px}.flag span:nth-child(1){background:#45a96b}.flag span:nth-child(2){background:#fff}.flag span:nth-child(3){background:#d84b4b}.hero h1{font-size:25px;line-height:1.25;margin:19px 0 6px;position:relative;z-index:1}.hero p{font-size:13px;color:#d9eee2;margin:0;position:relative;z-index:1}.wrap{max-width:760px;margin:auto;padding:0 16px}.searchbox{margin:-19px auto 22px;position:relative;z-index:2;background:#fff;padding:9px;border-radius:16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:9px}.searchbox .glass{font-size:19px;padding-left:5px;color:var(--green)}.searchbox input{border:0;outline:0;flex:1;min-width:0;padding:9px 3px;color:var(--ink);background:transparent}.section-head{display:flex;align-items:center;justify-content:space-between;margin:22px 0 12px}.section-head h2{font-size:17px;margin:0}.smallmuted{font-size:12px;color:var(--muted)}.categories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cat{border:1px solid var(--line);background:#fff;border-radius:15px;padding:14px 12px;text-align:left;display:flex;gap:11px;align-items:center;color:var(--ink);box-shadow:0 3px 12px #12351c06}.cat.active{border-color:var(--green);background:#eef8f1}.cat .ico{width:40px;height:40px;border-radius:12px;background:#e9f5ed;display:grid;place-items:center;font-size:20px}.cat strong{display:block;font-size:13px}.cat small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.featured{background:linear-gradient(120deg,#fff,#f1f8f2);border:1px solid #dceade;border-radius:18px;padding:15px;display:flex;align-items:center;gap:13px}.book{width:56px;height:66px;border-radius:8px;background:linear-gradient(145deg,#0a7545,#064a2e);color:#f5d477;display:grid;place-items:center;font-size:26px;flex:none;box-shadow:4px 4px 0 #d9e8dc}.featured h3{font-size:14px;margin:0 0 5px}.featured p{font-size:11px;color:var(--muted);margin:0 0 9px}.pill{display:inline-block;background:#e7f3e9;color:#17613c;border-radius:20px;padding:4px 8px;font-size:10px;font-weight:700}.doclist{display:grid;gap:10px}.doc{background:#fff;border:1px solid var(--line);border-radius:15px;padding:13px;display:flex;gap:12px;align-items:center}.docicon{width:43px;height:47px;border-radius:11px;background:#fff0ef;color:#c7463e;display:grid;place-items:center;font-size:20px;flex:none}.docmain{min-width:0;flex:1}.docmain h3{font-size:13px;margin:0 0 4px;overflow-wrap:anywhere}.docmain p{font-size:11px;color:var(--muted);margin:0}.docactions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.btn{border:0;border-radius:10px;padding:9px 12px;font-size:12px;font-weight:700}.primary{background:var(--green);color:#fff}.soft{background:#eaf4ed;color:var(--green)}.danger{background:#fff0ef;color:var(--red)}.empty{padding:25px;text-align:center;color:var(--muted);background:#fff;border:1px dashed #cbd8ce;border-radius:15px;font-size:13px}.adminpanel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:15px;margin-top:18px}.adminpanel h2{font-size:16px;margin:0 0 12px}.field{display:grid;gap:6px;margin:10px 0}.field label{font-size:12px;font-weight:700;color:#526158}.field input,.field textarea,.field select{width:100%;border:1px solid #dce5de;border-radius:10px;padding:11px;background:#fbfdfb;outline-color:var(--green);color:var(--ink)}.field textarea{min-height:72px;resize:vertical}.formrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}.adminbar{display:flex;justify-content:space-between;align-items:center;gap:10px}.hidden{display:none!important}.notice{font-size:12px;color:var(--muted);line-height:1.5;margin:9px 0}.status{font-size:12px;margin-top:9px;color:var(--green)}.bottom{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:9px 5px calc(9px + env(safe-area-inset-bottom));z-index:5}.bottom button{border:0;background:transparent;color:#7b8980;font-size:10px;display:grid;gap:3px;justify-items:center;min-width:54px}.bottom button span{font-size:19px}.bottom button.active{color:var(--green);font-weight:800}.overlay{position:fixed;inset:0;background:#0b2118a6;z-index:10;display:grid;place-items:center;padding:18px}.modal{width:min(100%,430px);background:#fff;border-radius:18px;padding:18px;max-height:90vh;overflow:auto}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead h2{font-size:18px;margin:0}.xbtn{border:0;background:#edf3ee;border-radius:50%;width:34px;height:34px;font-size:19px}.footnote{text-align:center;color:#8b978f;font-size:10px;margin:25px 0 12px}@media(min-width:600px){.categories{grid-template-columns:repeat(4,minmax(0,1fr))}.cat{display:block}.cat .ico{margin-bottom:9px}.hero{padding-left:max(18px,calc((100% - 728px)/2));padding-right:max(18px,calc((100% - 728px)/2))}}
 </style>
 </head>
 <body>
-<header><div class="wrap hero"><div class="emblem" aria-label="Miisaanka caddaaladda">⚖️</div><div><div class="brand">Kaydka Xeerarka</div><h1>Somaliland</h1><p class="sub">Xeerarka Dalka, Awoodda Shacabka</p><div class="flagline">🇸🇴 &nbsp; Jamhuuriyadda Somaliland</div></div></div></header>
-<main>
- <div class="searchbox"><span class="searchicon">⌕</span><input id="search" type="search" placeholder="Raadi xeer, qodob ama dukumenti..." aria-label="Raadi xeer"><span class="searchlabel">⌕</span></div>
- <div class="sectionhead"><h2>Qaybaha xeerarka</h2><span class="count">Dooro qayb</span></div><div class="categories" id="categories"></div><div id="moreCategories" class="morecats hidden"></div>
- <section class="feature"><div class="pdficon">▤<small style="font-size:12px;font-weight:900">PDF</small></div><div style="min-width:0"><h2>Dukumentiyada sharciga</h2><p>Raadi, fur oo akhri xeerarka Somaliland.</p><button class="btn primary" id="showAll">Dhammaan dukumentiyada ›</button></div></section>
- <section class="listpanel" id="lawList"><div class="listintro"><div class="listicon">▤</div><div><h2 id="listTitle">Dastuurka</h2><p id="listSubtitle">Dukumentiyada qaybta Dastuurka</p></div><span class="pill" id="count">0 natiijo</span></div><div class="docs" id="docs"></div></section>
- <section class="admin" id="admin"><div class="adminhead"><h2>⚙️ Maamulka kaydka</h2><span class="status" id="adminState">Gelitaan maamul</span></div><p class="adminhint">Maamulka la oggolaaday oo keliya ayaa xeerar ku dari kara, wax ka beddeli kara ama tirtiri kara.</p>
-  <div id="loginBox"><input id="email" type="email" autocomplete="username" placeholder="Email-ka maamulka"><input id="password" type="password" autocomplete="current-password" placeholder="Furaha sirta ah"><button class="btn primary" id="login">Gal maamulka</button></div>
-  <div id="adminBox" class="hidden"><div class="formgrid"><div class="wide"><input id="title" placeholder="Magaca xeerka"></div><div><select id="category"></select></div><div><input id="lawNumber" placeholder="Lambarka xeerka"></div><div><input id="lawDate" placeholder="Taariikhda"></div><div class="wide"><textarea id="description" rows="3" placeholder="Sharaxaad kooban"></textarea></div><div class="wide"><input id="pdfUrl" type="url" placeholder="PDF URL"></div></div><label><input id="published" type="checkbox" checked> Si dadweynuhu u arkaan</label><div class="actions"><button class="btn primary" id="add">Ku dar xeerka</button><button class="btn secondary hidden" id="cancelEdit">Jooji wax-ka-beddelka</button><button class="btn secondary" id="logout">Ka bax</button></div></div><div id="message" class="adminstatus" role="status"></div>
+<header class="hero">
+ <div class="topline"><div class="seal">⚖️</div><div><div class="brand">KAYDKA XEERARKA<br>SOMALILAND</div><div class="subbrand">Aqoon • Cadaalad • Dastuur</div></div></div>
+ <div class="flag"><span></span><span></span><span></span></div>
+ <h1>Ku soo dhawoow kaydka<br>xeerarka Somaliland</h1>
+ <p>Meel keliya ka hel dastuurka, xeerarka iyo dukumentiyada sharciga.</p>
+</header>
+<main class="wrap">
+ <div class="searchbox"><span class="glass">⌕</span><input id="search" type="search" placeholder="Raadi xeer ama dukumenti..." aria-label="Raadi"></div>
+ <div class="section-head"><h2>Qaybaha xeerarka</h2><span class="smallmuted" id="count">Waa la soo rarayaa...</span></div>
+ <div class="categories" id="categories">
+  <button class="cat active" data-cat="Dhammaan"><span class="ico">▦</span><span><strong>Dhammaan</strong><small>Dhamaan dukumentiyada</small></span></button>
+  <button class="cat" data-cat="Dastuur"><span class="ico">📜</span><span><strong>Dastuur</strong><small>Dastuurka dalka</small></span></button>
+  <button class="cat" data-cat="Xeerar"><span class="ico">⚖️</span><span><strong>Xeerar</strong><small>Xeerarka kala duwan</small></span></button>
+  <button class="cat" data-cat="Sharciyo"><span class="ico">📚</span><span><strong>Sharciyo</strong><small>Sharciyada iyo qawaaniinta</small></span></button>
+ </div>
+ <div class="section-head"><h2>Dukumentiga muhiimka ah</h2></div>
+ <div class="featured"><div class="book">⚖</div><div style="flex:1"><h3>Dastuurka Jamhuuriyadda Somaliland</h3><p>Nuqulka dastuurka iyo dukumentiyada aasaasiga ah.</p><span class="pill">Dukumenti rasmi ah</span></div></div>
+ <div class="section-head"><h2>Liiska dukumentiyada</h2><span class="smallmuted" id="listCount"></span></div>
+ <div class="doclist" id="docs"><div class="empty">Xogta waa la soo rarayaa...</div></div>
+ <section class="adminpanel">
+  <div class="adminbar"><h2>Maamulka</h2><button class="btn soft" id="loginBtn">Gal maamulka</button></div>
+  <p class="notice">Qaybtan waxaa isticmaali kara maamulka oo keliya. Dadweynuhu waxay akhrisan karaan dukumentiyada la daabacay.</p>
+  <div id="adminArea" class="hidden">
+   <div class="adminbar"><span class="pill" id="adminEmail">Maamule</span><button class="btn danger" id="logoutBtn">Ka bax</button></div>
+   <form id="docForm">
+    <input type="hidden" id="editId">
+    <div class="field"><label for="docTitle">Magaca dukumentiga</label><input id="docTitle" required placeholder="Tusaale: Dastuurka Somaliland"></div>
+    <div class="formrow"><div class="field"><label for="docCategory">Qaybta</label><select id="docCategory"><option>Dastuur</option><option>Xeerar</option><option>Sharciyo</option><option>Go'aanno</option><option>Kale</option></select></div><div class="field"><label for="published">Daabacaad</label><select id="published"><option value="true">La daabacay</option><option value="false">Qoraal qabyo ah</option></select></div></div>
+    <div class="field"><label for="docDesc">Faahfaahin (ikhtiyaari)</label><textarea id="docDesc" placeholder="Faahfaahin kooban..."></textarea></div>
+    <div class="field"><label for="docUrl">Linkiga PDF / dukumentiga</label><input id="docUrl" type="url" placeholder="https://..." required></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" type="submit" id="saveBtn">Kaydi dukumentiga</button><button class="btn soft hidden" type="button" id="cancelEdit">Jooji tafatirka</button></div>
+    <div class="status" id="formStatus"></div>
+   </form>
+  </div>
  </section>
- <div class="notice"><strong>Fiiro gaar ah:</strong> Dukumentiyada sharciga waa in laga hubiyaa ilaha rasmiga ah. Nuqul aan la xaqiijin laguma tilmaami karo xeer hadda dhaqan-gal ah.</div>
+ <div class="footnote">© Kaydka Xeerarka Somaliland</div>
 </main>
-<footer><div class="star">★</div><strong>Kaydka Xeerarka Somaliland</strong><div>© 2026</div><div class="motto">Caddaalad, Sharaf iyo Horumar</div></footer>
-<nav class="bottomnav" aria-label="Hagidda app-ka"><button class="navbtn active" data-target="top"><span class="navico">⌂</span>Home</button><button class="navbtn" data-category="Dhammaan"><span class="navico">⚖</span>Xeerarka</button><button class="navbtn" data-target="lawList"><span class="navico">▤</span>Dukumentiyada</button><button class="navbtn" data-target="search"><span class="navico">⌕</span>Raadi</button><button class="navbtn" data-target="admin"><span class="navico">⚙</span>Maamulka</button></nav>
+<nav class="bottom">
+ <button class="active" data-nav="home"><span>⌂</span>Hoyga</button>
+ <button data-nav="laws"><span>⚖</span>Xeerarka</button>
+ <button data-nav="docs"><span>▤</span>Dukumenti</button>
+ <button data-nav="search"><span>⌕</span>Raadi</button>
+ <button data-nav="admin"><span>☷</span>Maamulka</button>
+</nav>
+<div id="loginModal" class="overlay hidden">
+ <div class="modal">
+  <div class="modalhead"><h2>Gelitaanka maamulka</h2><button class="xbtn" id="closeModal">×</button></div>
+  <form id="loginForm">
+   <div class="field"><label for="email">Email-ka maamulka</label><input id="email" type="email" autocomplete="username" required></div>
+   <div class="field"><label for="password">Furaha sirta ah</label><input id="password" type="password" autocomplete="current-password" required></div>
+   <button class="btn primary" style="width:100%" type="submit">Soo gal</button><div class="status" id="loginStatus"></div>
+  </form>
+ </div>
+</div>
 <script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
-import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
-import { getFirestore, collection, getDocs, query, where, addDoc, updateDoc, deleteDoc, doc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
-const firebaseConfig={apiKey:"AIzaSyBlGm3rlZX3xXP4B0SUnfwUzqGxqw8NCmc",authDomain:"kaydka-xeerarka-somaliland.firebaseapp.com",projectId:"kaydka-xeerarka-somaliland",storageBucket:"kaydka-xeerarka-somaliland.firebasestorage.app",messagingSenderId:"436097649909",appId:"1:436097649909:web:0848449e09c0bc5a2a89bc"};
-const ADMIN_UID="wR96trqkR0UU8PtO8cdTAle7PdF2";
-const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);
-const categories=[{name:"Dastuurka",icon:"▤",desc:"Dastuurka Somaliland"},{name:"Xeerka Ciqaabta",icon:"⚖",desc:"Ciqaabta iyo dembiyada"},{name:"Habka Ciqaabta",icon:"⚒",desc:"Habraaca dacwadaha"},{name:"Booliska",icon:"✦",desc:"Xeerarka booliska"}];
-const extraCategories=[{name:"Garsoorka",icon:"⚖",desc:"Maxkamadaha iyo garsoorka"},{name:"Shaqada",icon:"♟",desc:"Shaqaalaha iyo shaqada"},{name:"Dhulka",icon:"♣",desc:"Dhulka iyo hantida"},{name:"Xuquuqda Carruurta",icon:"♙",desc:"Ilaalinta carruurta"},{name:"Xeerar kale",icon:"📁",desc:"Dukumentiyo kale"},{name:"Dhammaan",icon:"▦",desc:"Dhammaan xeerarka"}];
-let selected="Dastuurka",documents=[],isAdmin=false,moreOpen=false,editingId=null;
-const $=id=>document.getElementById(id),cats=$("categories"),more=$("moreCategories"),docs=$("docs"),search=$("search");
-function say(msg){$("message").textContent=msg}
-function makeCategory(item){const b=document.createElement("button");b.type="button";b.className="cat"+(selected===item.name?" active":"");b.innerHTML=`<span class="ico">${item.icon}</span><span>${item.name}</span>`;b.title=item.desc;b.onclick=()=>{selected=item.name;renderCats();renderDocs();document.querySelectorAll(".navbtn").forEach(x=>x.classList.toggle("active",x.dataset.category===item.name))};return b}
-function renderCats(){cats.innerHTML="";categories.forEach(c=>cats.appendChild(makeCategory(c)));const moreButton=document.createElement("button");moreButton.type="button";moreButton.className="cat"+(extraCategories.some(c=>c.name===selected)&&selected!=="Dhammaan"?" active":"");moreButton.innerHTML='<span class="ico">•••</span><span>Xeerarka Kale</span>';moreButton.onclick=()=>{moreOpen=!moreOpen;more.classList.toggle("hidden",!moreOpen)};cats.appendChild(moreButton);more.innerHTML="";extraCategories.forEach(c=>more.appendChild(makeCategory(c)));more.classList.toggle("hidden",!moreOpen);$("category").innerHTML=[...categories,...extraCategories.filter(c=>c.name!=="Dhammaan")].map(c=>`<option value="${c.name}">${c.name}</option>`).join("")}
-function renderDocs(){const q=search.value.trim().toLocaleLowerCase();const found=documents.filter(d=>(selected==="Dhammaan"||d.category===selected)&&`${d.title} ${d.category} ${d.description||""} ${d.lawNumber||""} ${d.date||""}`.toLocaleLowerCase().includes(q));$("listTitle").textContent=selected==="Dhammaan"?"Dhammaan dukumentiyada":selected;$("listSubtitle").textContent=selected==="Dhammaan"?"Dhammaan xeerarka iyo dukumentiyada sharciga":"Dukumentiyada qaybta "+selected;$("count").textContent=found.length+" natiijo";docs.innerHTML="";if(!found.length){docs.innerHTML='<div class="empty">Weli dukumenti PDF ah laguma darin qaybtan.</div>';return}found.forEach(d=>{const el=document.createElement("article");el.className="doc";const h=document.createElement("h3");h.textContent=d.title;const m=document.createElement("div");m.className="meta";m.textContent=[d.category,d.lawNumber,d.date].filter(Boolean).join(" · ");const p=document.createElement("p");p.className="desc";p.textContent=d.description||"";el.append(h,m,p);const actions=document.createElement("div");actions.className="actions";if(d.pdf){const a=document.createElement("a");a.className="btn primary";a.href=d.pdf;a.target="_blank";a.rel="noopener";a.textContent="▣ Fur PDF";actions.append(a)}if(isAdmin){const edit=document.createElement("button");edit.className="btn secondary";edit.textContent="Wax ka beddel";edit.onclick=()=>startEdit(d);actions.append(edit);const del=document.createElement("button");del.className="btn danger";del.textContent="Tirtir";del.onclick=async()=>{if(confirm("Ma hubtaa inaad tirtirayso xeerkan?")){try{await deleteDoc(doc(db,"Xeererka",d.id));say("Xeerka waa la tirtiray.");await loadDocs()}catch(e){say("Tirtiriddu way fashilantay: "+e.message)}}};actions.append(del)}el.append(actions);docs.append(el)})}
-async function loadDocs(){try{let snap;if(isAdmin){snap=await getDocs(collection(db,"Xeererka"))}else{snap=await getDocs(query(collection(db,"Xeererka"),where("laDaabacay","==",true)))}documents=snap.docs.map(x=>{const v=x.data();return{id:x.id,title:v.magac||v.magaca||v.title||x.id,category:v.Qaybta||v.qaybta||v.category||"Xeerar kale",description:v.sharaxaad||v.description||"",lawNumber:v.lawNumber||v.lambarka||"",date:v.date||v.taariikh||"",pdf:v.pdfUrl||v.pdfURL||v.pdf||"",published:v.laDaabacay!==false}});renderDocs()}catch(e){docs.innerHTML='<div class="empty">Xogta lama soo qaadi karin. Hubi Firestore Rules. ('+e.code+')</div>';say("Khalad xog-raadis: "+e.message)}}
-function resetForm(){editingId=null;["title","lawNumber","lawDate","description","pdfUrl"].forEach(id=>$(id).value="");$("category").value="Dastuurka";$("published").checked=true;$("add").textContent="Ku dar xeerka";$("cancelEdit").classList.add("hidden")}
-function startEdit(d){editingId=d.id;$("title").value=d.title;$("category").value=d.category;$("lawNumber").value=d.lawNumber;$("lawDate").value=d.date;$("description").value=d.description;$("pdfUrl").value=d.pdf;$("published").checked=d.published;$("add").textContent="Kaydi isbeddelka";$("cancelEdit").classList.remove("hidden");$("admin").scrollIntoView({behavior:"smooth"});say("Waxaad hadda wax ka beddelaysaa: "+d.title)}
-$("login").onclick=async()=>{try{await signInWithEmailAndPassword(auth,$("email").value.trim(),$("password").value);say("Gelitaanka waa la xaqiijiyey.")}catch(e){say("Gelitaanku wuu fashilmay: "+e.message)}};
-$("logout").onclick=()=>signOut(auth);
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { getFirestore, collection, getDocs, addDoc, updateDoc, deleteDoc, doc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+/* Firebase project settings for Kaydka Xeerarka Somaliland */
+const firebaseConfig = {
+ apiKey: "AIzaSyBlGm3rlZX3xXP4B0SUnfwUzqGxqw8NCmc",
+ authDomain: "kaydka-xeerarka-somaliland.firebaseapp.com",
+ projectId: "kaydka-xeerarka-somaliland",
+ storageBucket: "kaydka-xeerarka-somaliland.firebasestorage.app",
+ messagingSenderId: "436097649909",
+ appId: "1:436097649909:web:0848449e09c0bc5a2a89bc"
+};
+const ADMIN_UID = "wR96trqkR0UU8PtO8cdTAle7PdF2";
+const app=initializeApp(firebaseConfig), auth=getAuth(app), db=getFirestore(app);
+const $=id=>document.getElementById(id);
+let allDocs=[], currentUser=null, activeCategory="Dhammaan";
+
+function pick(data,keys,fallback=""){for(const k of keys){if(data[k]!==undefined&&data[k]!==null&&data[k]!=="")return data[k]}return fallback}
+function titleOf(d){return pick(d,["magac","title","name","cinwaan","xeerka","documentName"],"Dukumenti aan magac lahayn")}
+function descOf(d){return pick(d,["faahfaahin","sharaxaad","description","desc"],"")}
+function catOf(d){return pick(d,["qayb","category","nooc","type"],"Kale")}
+function urlOf(d){return pick(d,["pdfUrl","fileUrl","url","link","documentUrl","downloadURL"],"")}
+function isPublished(d){return d.laDaabacay===false||d.published===false||d.laDaabacay==="false"?false:true}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+async function loadDocs(){
+ $("docs").innerHTML='<div class="empty">Xogta waa la soo rarayaa...</div>';
+ try{
+  const snap=await getDocs(collection(db,"Xeererka"));
+  allDocs=snap.docs.map(x=>({id:x.id,...x.data()}));
+  render();
+ }catch(e){$("docs").innerHTML='<div class="empty">Xogta lama soo rari karin. Hubi internet-ka iyo Firestore Rules-ka.</div>'; $("count").textContent="Khalad"; console.error(e)}
+}
+function render(){
+ const q=$("search").value.trim().toLowerCase();
+ const visible=allDocs.filter(d=>(currentUser||isPublished(d))&&(activeCategory==="Dhammaan"||catOf(d).toLowerCase()===activeCategory.toLowerCase())&&(`${titleOf(d)} ${descOf(d)} ${catOf(d)}`).toLowerCase().includes(q));
+ $("count").textContent=`${visible.length} dukumenti`;
+ $("listCount").textContent=`${visible.length} natiijo`;
+ $("docs").innerHTML=visible.length?visible.map(d=>{
+  const url=urlOf(d),admin=currentUser;
+  return `<article class="doc"><div class="docicon">PDF</div><div class="docmain"><h3>${esc(titleOf(d))}</h3><p>${esc(catOf(d))}${descOf(d)?" • "+esc(descOf(d)):""}${!isPublished(d)?" • Qabyo":""}</p></div><div class="docactions">${url?`<a class="btn soft" href="${esc(url)}" target="_blank" rel="noopener">Fur</a>`:""}${admin?`<button class="btn soft" data-edit="${esc(d.id)}">Tafatir</button><button class="btn danger" data-delete="${esc(d.id)}">Tirtir</button>`:""}</div></article>`;
+ }).join(""):'<div class="empty">Wax dukumenti ah lama helin.</div>';
+ $("docs").querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>editDoc(b.dataset.edit));
+ $("docs").querySelectorAll("[data-delete]").forEach(b=>b.onclick=()=>removeDoc(b.dataset.delete));
+}
+function setAdmin(user){
+ currentUser=user&&user.uid===ADMIN_UID?user:null;
+ $("adminArea").classList.toggle("hidden",!currentUser);
+ $("loginBtn").classList.toggle("hidden",!!currentUser);
+ if(currentUser)$("adminEmail").textContent=currentUser.email||"Maamule";
+ render();
+}
+onAuthStateChanged(auth,user=>setAdmin(user));
+$("search").addEventListener("input",render);
+$("categories").querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{activeCategory=b.dataset.cat;$("categories").querySelectorAll(".cat").forEach(x=>x.classList.toggle("active",x===b));render()});
+$("loginBtn").onclick=()=>$("loginModal").classList.remove("hidden");
+$("closeModal").onclick=()=>$("loginModal").classList.add("hidden");
+$("loginForm").onsubmit=async e=>{e.preventDefault();$("loginStatus").textContent="Waa la hubinayaa...";try{const cred=await signInWithEmailAndPassword(auth,$("email").value,$("password").value);if(cred.user.uid!==ADMIN_UID){await signOut(auth);throw new Error("Akoonkan looma oggola maamulka.");}$("loginModal").classList.add("hidden");$("loginStatus").textContent="";}catch(err){$("loginStatus").textContent=err.message}};
+$("logoutBtn").onclick=()=>signOut(auth);
+function resetForm(){$("docForm").reset();$("editId").value="";$("saveBtn").textContent="Kaydi dukumentiga";$("cancelEdit").classList.add("hidden");$("formStatus").textContent=""}
+function editDoc(id){const d=allDocs.find(x=>x.id===id);if(!d)return;$("editId").value=id;$("docTitle").value=titleOf(d);$("docCategory").value=catOf(d);$("docDesc").value=descOf(d);$("docUrl").value=urlOf(d);$("published").value=String(isPublished(d));$("saveBtn").textContent="Cusboonaysii";$("cancelEdit").classList.remove("hidden");$("docForm").scrollIntoView({behavior:"smooth",block:"center"})}
 $("cancelEdit").onclick=resetForm;
-onAuthStateChanged(auth,async user=>{isAdmin=!!user&&user.uid===ADMIN_UID;$("loginBox").classList.toggle("hidden",!!user);$("adminBox").classList.toggle("hidden",!isAdmin);$("adminState").textContent=isAdmin?"Maamule ayaa galay":user?"Akoon aan maamule ahayn":"Ma jiro maamule galay";if(user&&!isAdmin)say("Akoonkan ma laha oggolaanshaha maamulka.");if(!isAdmin)resetForm();await loadDocs()});
-$("add").onclick=async()=>{if(!isAdmin){say("Ma lihid oggolaansho.");return}const title=$("title").value.trim(),pdf=$("pdfUrl").value.trim();if(!title){say("Geli magaca xeerka.");return}const data={magac:title,Qaybta:$("category").value,lawNumber:$("lawNumber").value.trim(),date:$("lawDate").value.trim(),sharaxaad:$("description").value.trim(),pdfUrl:pdf,laDaabacay:$("published").checked,updatedAt:serverTimestamp()};try{if(editingId){await updateDoc(doc(db,"Xeererka",editingId),data);say("Isbeddelka waa la kaydiyey.")}else{data.createdAt=serverTimestamp();await addDoc(collection(db,"Xeererka"),data);say("Xeerka waa lagu daray.")}resetForm();await loadDocs()}catch(e){say("Kaydintu way fashilantay: "+e.message)}};
-search.addEventListener("input",renderDocs);$("showAll").onclick=()=>{selected="Dhammaan";moreOpen=true;renderCats();renderDocs();$("lawList").scrollIntoView({behavior:"smooth"})};
-document.querySelectorAll(".navbtn").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".navbtn").forEach(x=>x.classList.remove("active"));b.classList.add("active");if(b.dataset.category){selected=b.dataset.category;moreOpen=true;renderCats();renderDocs();$("lawList").scrollIntoView({behavior:"smooth"})}else if(b.dataset.target==="top"){window.scrollTo({top:0,behavior:"smooth"})}else if(b.dataset.target==="search"){search.focus();window.scrollTo({top:0,behavior:"smooth"})}else $(b.dataset.target).scrollIntoView({behavior:"smooth"})}));
-renderCats();loadDocs();
+$("docForm").onsubmit=async e=>{
+ e.preventDefault();if(!currentUser)return;
+ const id=$("editId").value;
+ const values={magac:$("docTitle").value.trim(),qayb:$("docCategory").value,faahfaahin:$("docDesc").value.trim(),pdfUrl:$("docUrl").value.trim(),laDaabacay:$("published").value==="true",updatedAt:serverTimestamp()};
+ try{
+  $("formStatus").textContent="Waa la kaydinayaa...";
+  if(id){const old=allDocs.find(x=>x.id===id)||{};const preserve={...old};delete preserve.id;await updateDoc(doc(db,"Xeererka",id),{...preserve,...values});}
+  else await addDoc(collection(db,"Xeererka"),{...values,createdAt:serverTimestamp()});
+  resetForm();await loadDocs();$("formStatus").textContent="Si guul leh ayaa loo kaydiyey.";
+ }catch(err){$("formStatus").textContent="Khalad: "+err.message;console.error(err)}
+};
+async function removeDoc(id){const d=allDocs.find(x=>x.id===id);if(!d||!confirm(`Ma hubtaa inaad tirtirayso "${titleOf(d)}"?`))return;try{await deleteDoc(doc(db,"Xeererka",id));await loadDocs()}catch(e){alert("Tirtiriddu way fashilantay: "+e.message)}}
+document.querySelectorAll("[data-nav]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-nav]").forEach(x=>x.classList.toggle("active",x===b));if(b.dataset.nav==="search")$("search").focus();else if(b.dataset.nav==="admin")document.querySelector(".adminpanel").scrollIntoView({behavior:"smooth"});else if(b.dataset.nav==="laws"){$("categories").scrollIntoView({behavior:"smooth"})}else if(b.dataset.nav==="docs")$("docs").scrollIntoView({behavior:"smooth"});else window.scrollTo({top:0,behavior:"smooth"})});
+loadDocs();
 </script>
-</body></html>
+</body>
+</html>
