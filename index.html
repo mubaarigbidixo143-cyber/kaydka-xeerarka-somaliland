@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="so">
 <head>
@@ -7,24 +8,36 @@
 <title>Kaydka Xeerarka Somaliland</title>
 <style>
 :root{--green:#123b35;--gold:#d5a83b;--paper:#f5f6f2;--ink:#172521;--muted:#64736d}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink)}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--paper);color:var(--ink)}
 header{background:linear-gradient(135deg,#123b35,#1d594c);color:white;padding:28px 18px 34px}
-.wrap{max-width:980px;margin:auto}.brand{font-weight:800;letter-spacing:.2px;font-size:14px;color:#f0d58a}
-h1{font-size:clamp(26px,6vw,42px);line-height:1.12;margin:12px 0 10px}.sub{color:#dce9e3;max-width:650px;line-height:1.55;margin:0}
-main{max-width:980px;margin:-18px auto 40px;padding:0 14px}.searchbox{background:white;padding:14px;border-radius:16px;box-shadow:0 8px 28px #0b2c2518}
-input{width:100%;padding:15px;border:1px solid #d8e0db;border-radius:11px;font-size:16px;outline-color:var(--gold)}
-.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:24px 2px 12px}h2{font-size:20px;margin:0}.count{font-size:13px;color:var(--muted)}
+.wrap{max-width:980px;margin:auto}
+.brand{font-weight:800;font-size:14px;color:#f0d58a}
+h1{font-size:clamp(26px,6vw,42px);line-height:1.12;margin:12px 0}
+.sub{color:#dce9e3;line-height:1.55}
+main{max-width:980px;margin:-18px auto 40px;padding:0 14px}
+.searchbox,.doc,.admin{background:white;padding:16px;border-radius:14px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #d8e0db;border-radius:11px;font:inherit;margin:5px 0 10px}
+.sectionhead{display:flex;justify-content:space-between;margin:24px 2px 12px}
+h2{font-size:20px;margin:0}
+.count,.meta,.status{font-size:13px;color:var(--muted)}
 .categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}
-.cat{border:1px solid #e1e7e2;background:white;border-radius:13px;padding:14px;text-align:left;color:var(--ink);font:inherit;cursor:pointer;min-height:76px}
-.cat strong{display:block;font-size:14px}.cat small{color:var(--muted);display:block;margin-top:5px}.cat.active{border-color:var(--green);background:#eaf2ee}
-.docs{display:grid;gap:11px}.doc{background:white;border:1px solid #e2e8e3;border-radius:14px;padding:16px}
-.doc h3{font-size:17px;margin:0 0 7px}.meta{font-size:12px;color:var(--muted);line-height:1.5}.desc{font-size:14px;line-height:1.5;margin:9px 0;color:#40504a}
-.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}a.btn,button.btn{border:0;border-radius:9px;padding:10px 13px;text-decoration:none;font:600 13px system-ui;cursor:pointer}
-.primary{background:var(--green);color:white}.secondary{background:#edf2ee;color:var(--green)}
+.cat{border:1px solid #e1e7e2;background:white;border-radius:13px;padding:14px;text-align:left;color:var(--ink);font:inherit;cursor:pointer}
+.cat strong,.cat small{display:block}
+.cat small{color:var(--muted);margin-top:5px}
+.cat.active{border-color:var(--green);background:#eaf2ee}
+.docs{display:grid;gap:11px}
+.doc h3{font-size:17px;margin:0 0 7px}
+.desc{font-size:14px;line-height:1.5}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+a.btn,button.btn{border:0;border-radius:9px;padding:10px 13px;text-decoration:none;font:600 13px system-ui;cursor:pointer}
+.primary{background:var(--green);color:white}
+.secondary{background:#edf2ee;color:var(--green)}
 .empty{background:white;border-radius:12px;padding:22px;color:var(--muted);text-align:center}
-.notice{margin-top:20px;padding:14px;border-left:4px solid var(--gold);background:#fff9e9;border-radius:8px;font-size:13px;line-height:1.5;color:#55451e}
+.notice{margin-top:20px;padding:14px;border-left:4px solid var(--gold);background:#fff9e9;border-radius:8px;font-size:13px}
+.hidden{display:none!important}
+.danger{background:#8b2929;color:white}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
-@media(min-width:700px){header{padding-top:40px;padding-bottom:52px}.searchbox{padding:18px}}
 </style>
 </head>
 <body>
@@ -34,32 +47,126 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
 <p class="sub">Meel lagu ururiyey xeerarka iyo dukumentiyada sharciga. Raadi, akhri, oo soo dejiso dukumentiyada la xaqiijiyey.</p>
 </div></header>
 <main>
-<div class="searchbox"><input id="search" type="search" placeholder="Raadi xeer, qodob ama qayb..." aria-label="Raadi xeerarka"></div>
+<div class="searchbox"><input id="search" type="search" placeholder="Raadi xeer, qodob ama qayb..."></div>
 <div class="sectionhead"><h2>Qaybaha xeerarka</h2><span class="count">Dooro qayb</span></div>
 <div class="categories" id="categories"></div>
 <div class="sectionhead"><h2 id="listTitle">Dukumentiyada</h2><span class="count" id="count"></span></div>
 <div class="docs" id="docs"></div>
-<div class="notice"><strong>Ogeysiis:</strong> Dukumentiyada sharciga waa in laga hubiyaa ilaha rasmiga ah. Nuqul aan la xaqiijin laguma tilmaami karo xeer hadda dhaqan-gal ah. PDF-yada waxaa lagu dari doonaa marka la helo nuqullo sax ah.</div>
+<section class="admin">
+<h2>Maamulka kaydka</h2>
+<p class="status">Maamulka oo keliya ayaa xeerar ku dari kara ama ka saari kara.</p>
+<div id="loginBox">
+<input id="email" type="email" placeholder="Email-ka maamulka">
+<input id="password" type="password" placeholder="Furaha sirta ah">
+<button class="btn primary" id="login">Gal maamulka</button>
+</div>
+<div id="adminBox" class="hidden">
+<input id="title" placeholder="Magaca xeerka">
+<select id="category"></select>
+<input id="lawNumber" placeholder="Lambarka xeerka">
+<input id="lawDate" placeholder="Taariikhda">
+<textarea id="description" placeholder="Sharaxaad kooban"></textarea>
+<input id="pdfUrl" type="url" placeholder="PDF URL">
+<label><input id="published" type="checkbox" checked style="width:auto"> Si dadweynuhu u arkaan</label>
+<button class="btn primary" id="add">Ku dar xeerka</button>
+<button class="btn secondary" id="logout">Ka bax</button>
+</div>
+<div id="message" class="status"></div>
+</section>
+<div class="notice"><strong>Ogeysiis:</strong> Dukumentiyada sharciga waa in laga hubiyaa ilaha rasmiga ah. Nuqul aan la xaqiijin laguma tilmaami karo xeer hadda dhaqan-gal ah.</div>
 </main>
 <footer>Kaydka Xeerarka Somaliland · Bog xog-ururin</footer>
-<script>
-const categories=[
-["Dhammaan","Dhammaan xeerarka"],["Dastuurka","Dastuurka Somaliland"],["Xeerka Ciqaabta","Ciqaabta iyo dembiyada"],["Habka Ciqaabta","Habraaca dacwadaha"],["Booliska","Xeerarka booliska"],["Garsoorka","Maxkamadaha iyo garsoorka"],["Shaqada","Shaqaalaha iyo shaqada"],["Dhulka","Dhulka iyo hantida"],["Xuquuqda Carruurta","Ilaalinta carruurta"],["Xeerar kale","Dukumentiyo kale"]
-];
-// Ku dar PDF marka URL rasmi ah la xaqiijiyo.
-const documents=[];
-let selected="Dhammaan";
-const cats=document.getElementById("categories"),docs=document.getElementById("docs"),search=document.getElementById("search");
-function renderCats(){cats.innerHTML="";categories.forEach(([name,desc])=>{const b=document.createElement("button");b.className="cat"+(selected===name?" active":"");b.innerHTML=`<strong>${name}</strong><small>${desc}</small>`;b.onclick=()=>{selected=name;renderCats();renderDocs()};cats.appendChild(b)})}
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import { getFirestore, collection, getDocs, query, where, addDoc, deleteDoc, doc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+const firebaseConfig = {
+ apiKey:"AIzaSyBlGm3rlZX3xXP4B0SUnfwUzqGxqw8NCmc",
+ authDomain:"kaydka-xeerarka-somaliland.firebaseapp.com",
+ projectId:"kaydka-xeerarka-somaliland",
+ storageBucket:"kaydka-xeerarka-somaliland.firebasestorage.app",
+ messagingSenderId:"436097649909",
+ appId:"1:436097649909:web:0848449e09c0bc5a2a89bc"
+};
+const ADMIN_UID="wR96trqkR0UU8PtO8cdTAle7PdF2";
+const app=initializeApp(firebaseConfig);
+const auth=getAuth(app);
+const db=getFirestore(app);
+const categories=[["Dhammaan","Dhammaan xeerarka"],["Dastuurka","Dastuurka Somaliland"],["Xeerka Ciqaabta","Ciqaabta iyo dembiyada"],["Habka Ciqaabta","Habraaca dacwadaha"],["Booliska","Xeerarka booliska"],["Garsoorka","Maxkamadaha iyo garsoorka"],["Shaqada","Shaqaalaha iyo shaqada"],["Dhulka","Dhulka iyo hantida"],["Xuquuqda Carruurta","Ilaalinta carruurta"],["Xeerar kale","Dukumentiyo kale"]];
+let selected="Dhammaan",documents=[],isAdmin=false;
+const $=id=>document.getElementById(id);
+const cats=$("categories"),docs=$("docs"),search=$("search");
+function say(msg){$("message").textContent=msg}
+function renderCats(){
+ cats.innerHTML="";
+ categories.forEach(([name,desc])=>{
+  const b=document.createElement("button");
+  b.className="cat"+(selected===name?" active":"");
+  b.innerHTML=`<strong>${name}</strong><small>${desc}</small>`;
+  b.onclick=()=>{selected=name;renderCats();renderDocs()};
+  cats.appendChild(b);
+ });
+ $("category").innerHTML=categories.slice(1).map(([n])=>`<option>${n}</option>`).join("");
+}
 function renderDocs(){
  const q=search.value.trim().toLowerCase();
- const found=documents.filter(d=>(selected==="Dhammaan"||d.category===selected)&&`${d.title} ${d.category} ${d.description||""}`.toLowerCase().includes(q));
- document.getElementById("listTitle").textContent=selected==="Dhammaan"?"Dukumentiyada":selected;
- document.getElementById("count").textContent=found.length+" dukumenti";
+ const found=documents.filter(d=>(selected==="Dhammaan"||d.category===selected)&&`${d.title} ${d.category} ${d.description||""} ${d.lawNumber||""}`.toLowerCase().includes(q));
+ $("listTitle").textContent=selected==="Dhammaan"?"Dukumentiyada":selected;
+ $("count").textContent=found.length+" dukumenti";
  docs.innerHTML="";
- if(!found.length){docs.innerHTML='<div class="empty">Weli dukumenti PDF ah laguma darin qaybtan.<br>Marka nuqullo rasmi ah la xaqiijiyo ayaa halkan lagu soo bandhigi doonaa.</div>';return}
- found.forEach(d=>{const el=document.createElement("article");el.className="doc";el.innerHTML=`<h3></h3><div class="meta"></div><p class="desc"></p><div class="actions"></div>`;el.querySelector("h3").textContent=d.title;el.querySelector(".meta").textContent=[d.category,d.lawNumber,d.date].filter(Boolean).join(" · ");el.querySelector(".desc").textContent=d.description||"";const a=document.createElement("a");a.className="btn primary";a.href=d.pdf;a.target="_blank";a.rel="noopener";a.textContent="Akhri PDF";el.querySelector(".actions").appendChild(a);docs.appendChild(el)})
+ if(!found.length){docs.innerHTML='<div class="empty">Weli dukumenti PDF ah laguma darin qaybtan.</div>';return}
+ found.forEach(d=>{
+  const el=document.createElement("article");el.className="doc";
+  const h=document.createElement("h3");h.textContent=d.title;
+  const m=document.createElement("div");m.className="meta";m.textContent=[d.category,d.lawNumber,d.date].filter(Boolean).join(" · ");
+  const p=document.createElement("p");p.className="desc";p.textContent=d.description||"";
+  el.append(h,m,p);
+  const actions=document.createElement("div");actions.className="actions";
+  if(d.pdf){const a=document.createElement("a");a.className="btn primary";a.href=d.pdf;a.target="_blank";a.rel="noopener";a.textContent="Akhri PDF";actions.append(a)}
+  if(isAdmin){const del=document.createElement("button");del.className="btn danger";del.textContent="Tirtir";del.onclick=async()=>{if(confirm("Ma hubtaa inaad tirtirayso xeerkan?")){await deleteDoc(doc(db,"Xeererka",d.id));await loadDocs()}};actions.append(del)}
+  el.append(actions);docs.append(el);
+ });
 }
-search.addEventListener("input",renderDocs);renderCats();renderDocs();
+async function loadDocs(){
+ try{
+  const snap=await getDocs(query(collection(db,"Xeererka"),where("laDaabacay","==",true)));
+  documents=snap.docs.map(x=>{
+   const v=x.data();
+   return{id:x.id,title:v.magac||v.magaca||v.title||x.id,category:v.Qaybta||v.qaybta||v.category||"Xeerar kale",description:v.sharaxaad||v.description||"",lawNumber:v.lawNumber||v.lambarka||"",date:v.date||v.taariikh||"",pdf:v.pdfUrl||v.pdfURL||v.pdf||""};
+  });
+  renderDocs();
+ }catch(e){
+  docs.innerHTML='<div class="empty">Xogta lama soo qaadi karin. Hubi Firestore Rules. ('+e.code+')</div>';
+ }
+}
+$("login").onclick=async()=>{
+ try{await signInWithEmailAndPassword(auth,$("email").value,$("password").value);say("Waad gashay.");}
+ catch(e){say("Gelitaanku wuu fashilmay: "+e.message);}
+};
+$("logout").onclick=()=>signOut(auth);
+onAuthStateChanged(auth,async user=>{
+ isAdmin=!!user&&user.uid===ADMIN_UID;
+ $("loginBox").classList.toggle("hidden",!!user);
+ $("adminBox").classList.toggle("hidden",!isAdmin);
+ if(user&&!isAdmin)say("Akoonkan ma laha oggolaanshaha maamulka.");
+ await loadDocs();
+});
+$("add").onclick=async()=>{
+ if(!isAdmin){say("Ma lihid oggolaansho.");return}
+ const title=$("title").value.trim(),pdf=$("pdfUrl").value.trim();
+ if(!title){say("Geli magaca xeerka.");return}
+ try{
+  await addDoc(collection(db,"Xeererka"),{magac:title,Qaybta:$("category").value,lawNumber:$("lawNumber").value.trim(),date:$("lawDate").value.trim(),sharaxaad:$("description").value.trim(),pdfUrl:pdf,laDaabacay:$("published").checked,createdAt:serverTimestamp()});
+  say("Xeerka waa lagu daray.");
+  ["title","lawNumber","lawDate","description","pdfUrl"].forEach(id=>$(id).value="");
+  await loadDocs();
+ }catch(e){say("Xeerka lama darin: "+e.message)}
+};
+search.addEventListener("input",renderDocs);
+renderCats();
+loadDocs();
 </script>
-</body></html>
+</body>
+</html>
