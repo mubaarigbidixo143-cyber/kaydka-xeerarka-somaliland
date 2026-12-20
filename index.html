@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="so">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#075b37">
+<title>Kaydka Xeerarka Somaliland</title>
+<style>
+:root{
+  --green:#075b37;--deep:#034326;--bright:#078447;--gold:#f4cf36;
+  --paper:#f1f7f1;--card:#fff;--ink:#17251e;--muted:#66766d;
+  --line:#dce9df;--shadow:0 8px 24px rgba(3,67,38,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.app{max-width:520px;min-height:100vh;margin:auto;background:var(--paper);overflow:hidden;position:relative}
+.topbar{min-height:104px;padding:20px 16px 16px;background:linear-gradient(135deg,#034326,#087a42);color:#fff;display:flex;align-items:center;gap:12px;border-radius:0 0 28px 28px;box-shadow:var(--shadow)}
+.brand-mark{width:62px;height:62px;display:grid;place-items:center;color:var(--gold);font-size:48px;flex:none}
+.brand{flex:1;text-align:center;line-height:1.05}
+.brand strong{display:block;font-size:clamp(19px,5vw,25px);font-weight:850}
+.brand strong span{color:var(--gold)}
+.brand small{display:block;margin-top:7px;font-size:11px;font-weight:650;letter-spacing:.4px;color:#f8edb6}
+.settings{border:1px solid rgba(255,255,255,.35);background:#034c2d;color:#fff;width:48px;height:48px;border-radius:16px;font-size:25px}
+.hero{margin:0;min-height:245px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:22px 18px;background:
+ linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.86)),
+ radial-gradient(circle at 50% 30%,#fff 0 12%,transparent 42%),
+ linear-gradient(120deg,#0a6b3e,#d9f0df 48%,#e7f3e8);border-bottom:5px solid var(--gold)}
+.hero:before{content:none}
+.somaliland-flag{
+  position:absolute;left:14px;top:32px;width:clamp(88px,25vw,122px);height:68px;
+  display:flex;flex-direction:column;overflow:hidden;border-radius:5px;
+  box-shadow:0 5px 12px #0003;transform:rotate(-3deg);z-index:2;
+  border:1px solid #ffffffaa
+}
+.somaliland-flag .flag-green{
+  height:33.33%;background:#07833d;color:#fff;display:flex;align-items:center;
+  justify-content:center;font-size:clamp(7px,2vw,10px);font-weight:800;white-space:nowrap
+}
+.somaliland-flag .flag-white{
+  height:33.33%;background:#fff;color:#111;display:grid;place-items:center;
+  font-size:27px;line-height:1
+}
+.somaliland-flag .flag-red{height:33.34%;background:#e51d2a}
+@media(max-width:380px){.somaliland-flag{left:8px;top:27px;width:78px;height:52px}.somaliland-flag .flag-white{font-size:21px}}
+.hero:after{content:"⚖";position:absolute;right:18px;top:25px;color:#b18b13;font-size:68px;opacity:.9}
+.hero-inner{position:relative;z-index:1;max-width:360px}
+.hero-emblem{font-size:43px;color:#08723e;text-shadow:0 2px #fff}
+.hero h1{font-size:clamp(27px,7vw,36px);line-height:1.04;color:#064b2d;margin:4px 0 10px;font-weight:900}
+.hero p{display:inline-block;margin:0;background:var(--green);color:white;padding:9px 17px;border-radius:30px;font-size:14px;font-weight:750}
+main{padding:18px 15px 32px}
+.search{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:40px;padding:6px 7px 6px 16px;box-shadow:var(--shadow);margin:0 0 18px}
+.search input{min-width:0;flex:1;border:0;outline:0;background:transparent;padding:12px 6px;font-size:15px;color:var(--ink)}
+.search button{width:46px;height:46px;border:0;border-radius:50%;background:var(--green);color:#fff;font-size:21px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:19px}
+.action{min-height:122px;border:0;border-radius:22px;padding:14px 10px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.action.laws{background:linear-gradient(145deg,#078b46,#034326);color:#fff}
+.action.admin{background:linear-gradient(145deg,#ffe85b,#efb900);color:#17331f}
+.action .symbol{font-size:37px;line-height:1}
+.action strong{font-size:23px}
+.action small{font-size:12px;font-weight:650}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:23px;overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-columns:112px 1fr;margin-top:8px}
+.book-art{display:grid;place-items:center;min-height:190px;background:linear-gradient(145deg,#dcefdc,#f8e9a4);font-size:74px}
+.info-copy{padding:16px 13px 14px}
+.pill{display:inline-block;border-radius:22px;background:var(--green);color:#fff;padding:7px 11px;font-size:12px;font-weight:800}
+.info-copy p{font-size:13px;line-height:1.55;margin:10px 0;color:#34453b}
+.primary{background:var(--green);color:white;border:0;border-radius:30px;padding:10px 15px;font-weight:750}
+.footer{margin:18px -15px -32px;padding:25px 16px 24px;text-align:center;color:#fff;background:linear-gradient(160deg,#034326,#087a42);border-top:5px solid var(--gold)}
+.footer strong{font-style:italic;font-size:15px}
+.page-head{display:flex;align-items:center;gap:10px;margin:0 0 16px}
+.back{width:43px;height:43px;border:0;border-radius:50%;background:var(--green);color:white;font-size:24px}
+.page-title{flex:1;text-align:center;border-radius:30px;background:linear-gradient(135deg,#078b46,#034326);color:white;padding:13px 8px;box-shadow:var(--shadow)}
+.page-title strong{display:block;font-size:23px}
+.page-title small{font-size:12px}
+.category-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.category{padding:0;border:1px solid #d5e7d8;border-radius:19px;overflow:hidden;background:white;box-shadow:var(--shadow);text-align:left;color:var(--ink)}
+.category .photo{height:105px;display:grid;place-items:center;font-size:53px;background:linear-gradient(135deg,#e3f0e5,#b9d8c1)}
+.category:nth-child(2n) .photo{background:linear-gradient(135deg,#e8f1f7,#c5d9e7)}
+.category:nth-child(3n) .photo{background:linear-gradient(135deg,#f7e8cb,#d7ad72)}
+.category .cat-name{background:var(--green);color:white;padding:10px 8px;text-align:center;font-weight:800;font-size:14px}
+.section-label{font-size:17px;color:var(--deep);margin:20px 2px 10px}
+.doc-list{display:grid;gap:10px}
+.doc{background:white;border:1px solid var(--line);border-radius:15px;padding:13px;box-shadow:0 3px 12px #00000009}
+.doc strong{display:block;font-size:15px;color:var(--deep)}
+.doc small{display:block;color:var(--muted);margin:5px 0 10px}
+.doc-actions{display:flex;gap:8px;flex-wrap:wrap}
+.doc-actions a,.doc-actions button{display:inline-block;text-decoration:none;border:0;border-radius:9px;padding:8px 12px;background:var(--green);color:white;font-size:12px;font-weight:700}
+.empty{padding:24px;text-align:center;color:var(--muted);background:#fff;border-radius:15px}
+.settings-panel,.admin-panel{background:#fff;border:1px solid var(--line);padding:16px;border-radius:18px;box-shadow:var(--shadow);margin-top:12px}
+.settings-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+input,select{width:100%;padding:12px;border:1px solid #cdded1;border-radius:10px;background:#fff;color:var(--ink);margin:6px 0 10px}
+label{font-size:13px;font-weight:700;color:var(--deep)}
+.form-btn{width:100%;padding:12px;border:0;border-radius:11px;background:var(--green);color:white;font-weight:800;margin:5px 0}
+.secondary{background:#e9f2eb;color:var(--deep)}
+.hidden{display:none!important}
+body.dark{--paper:#101a14;--card:#18251d;--ink:#edf6ef;--muted:#b2c2b6;--line:#304638;background:var(--paper)}
+body.dark .app,body.dark .doc,body.dark .info-card,body.dark .settings-panel,body.dark .admin-panel,body.dark .empty{background:#18251d;color:var(--ink)}
+body.dark .search{background:#18251d}
+body.dark .search input{color:var(--ink)}
+body.dark .category{background:#18251d;color:var(--ink)}
+body.dark .info-copy p{color:#c6d5ca}
+body.dark input,body.dark select{background:#101a14;color:#fff;border-color:#45614d}
+.pdf-viewer{min-height:480px;background:#e8eee9;border:1px solid var(--line);border-radius:15px;overflow:auto;padding:8px}.pdf-canvas-wrap{display:flex;justify-content:center;min-height:420px;background:#dfe7e1;border-radius:10px;padding:8px}.pdf-viewer canvas{display:block;max-width:100%;height:auto;background:#fff;box-shadow:0 2px 12px #0002}.pdf-controls{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 10px}.pdf-controls button{border:0;border-radius:9px;padding:9px 13px;background:var(--green);color:#fff;font-weight:700}.pdf-controls button:disabled{opacity:.45}.pdf-status{font-size:12px;color:var(--muted);text-align:center;margin:7px}.pdf-viewer-note{font-size:12px;color:var(--muted);margin:8px 2px 0}
+@media(min-width:520px){body{background:#dce8df}.app{box-shadow:0 0 35px #0002}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand-mark" aria-hidden="true">⚖</div>
+  <div class="brand"><strong>Kaydka Xeerarka <span>Somaliland</span></strong><small>Aqoon • Cadaalad • Dastuur</small></div>
+  <button class="settings" id="settingsBtn" aria-label="Settings">⚙</button>
+</header>
+
+<section id="homePage">
+  <section class="hero">
+    <div class="somaliland-flag" role="img" aria-label="Calanka Somaliland">
+      <div class="flag-green">لا إله إلا الله محمد رسول الله</div>
+      <div class="flag-white">★</div>
+      <div class="flag-red"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-emblem">✺</div>
+      <h1>Kaydka Xeerarka Somaliland</h1>
+      <p>“Xeerarka Dalka, Awoodda Shacabka”</p>
+    </div>
+  </section>
+  <main>
+    <div class="search">
+      <input id="searchInput" placeholder="Raadi Xeer, Qodob ama Dukumenti..." aria-label="Raadi">
+      <button id="searchBtn" aria-label="Raadi">⌕</button>
+    </div>
+    <div class="actions">
+      <button class="action laws" id="openCategories"><span class="symbol">⚖</span><strong>Heerarka</strong><small>Eeg xeerarka oo dhan</small></button>
+      <button class="action admin" id="openAdmin"><span class="symbol">⚙</span><strong>Maamulka</strong><small>Maamul oo maaree</small></button>
+    </div>
+    <article class="info-card">
+      <div class="book-art">📚</div>
+      <div class="info-copy">
+        <span class="pill">★ Dastuurka Somaliland</span>
+        <p>Dastuurka Somaliland waa aas-aaska dalka, wuxuuna qeexayaa xuquuqda muwaadiniinta iyo nidaamka dowladnimada.</p>
+        <button class="primary" id="constitutionBtn">▣ Akhri Dastuurka</button>
+      </div>
+    </article>
+    <div class="footer"><strong>“Dastuur Wanaagsan waa Nolol Wanaagsan”</strong></div>
+  </main>
+</section>
+
+<section id="categoriesPage" class="hidden">
+  <main>
+    <div class="page-head"><button class="back" data-back="homePage">‹</button><div class="page-title"><strong>⚖ Heerarka</strong><small>Dooro heerka aad rabto</small></div></div>
+    <div class="category-grid" id="categoryGrid"></div>
+  </main>
+</section>
+
+<section id="categoryDetailPage" class="hidden">
+  <main>
+    <div class="page-head"><button class="back" data-back="categoriesPage">‹</button><div class="page-title"><strong id="detailTitle">Xeerarka</strong><small>Dukumentiyada qaybta</small></div></div>
+    <div id="categoryDocs" class="doc-list"></div>
+  </main>
+</section>
+
+<section id="searchPage" class="hidden">
+  <main>
+    <div class="page-head"><button class="back" data-back="homePage">‹</button><div class="page-title"><strong>Raadinta</strong><small>Natiijooyinka dukumentiyada</small></div></div>
+    <div id="searchResults" class="doc-list"></div>
+  </main>
+</section>
+
+<section id="pdfViewerPage" class="hidden">
+  <main>
+    <div class="page-head"><button class="back" id="closePdfViewer">‹</button><div class="page-title"><strong id="pdfViewerTitle">Akhriska PDF</strong><small>Dukumentigaaga</small></div></div>
+    <div class="doc-actions" style="margin-bottom:10px"><a id="openPdfExternal" href="#" target="_blank" rel="noopener">Ku fur bog cusub</a><a id="downloadPdf" href="#" download>Download PDF</a></div>
+    <div class="pdf-controls"><button id="pdfPrev" type="button">Bogga hore</button><span id="pdfPageCount">Bogga 0 / 0</span><button id="pdfNext" type="button">Bogga xiga</button></div>
+    <p class="pdf-status" id="pdfStatus">PDF-ga waa la diyaarinayaa...</p>
+    <div class="pdf-viewer"><div class="pdf-canvas-wrap"><canvas id="pdfCanvas" aria-label="Bogga PDF"></canvas></div></div>
+    <p class="pdf-viewer-note">PDF-ga waxaa lagu akhrinayaa gudaha application-ka. Haddii uusan furmin, isticmaal “Ku fur bog cusub” ama “Download PDF”.</p>
+  </main>
+</section>
+
+<section id="settingsPage" class="hidden">
+  <main>
+    <div class="page-head"><button class="back" data-back="homePage">‹</button><div class="page-title"><strong>Settings</strong><small>Dejinta muuqaalka app-ka</small></div></div>
+    <div class="settings-panel">
+      <div class="settings-row"><span><b>Muuqaalka app-ka</b><br><small>Dooro iftiin ama mugdi</small></span><button class="primary" id="themeToggle">Dark / Light</button></div>
+      <div class="settings-row"><span>Light Mode</span><button class="primary secondary" id="lightMode">Dooro</button></div>
+      <div class="settings-row"><span>Dark Mode</span><button class="primary secondary" id="darkMode">Dooro</button></div>
+    </div>
+  </main>
+</section>
+
+<section id="adminPage" class="hidden">
+  <main>
+    <div class="page-head"><button class="back" data-back="homePage">‹</button><div class="page-title"><strong>Maamulka</strong><small>Gelitaanka maamulka</small></div></div>
+    <div class="admin-panel" id="loginPanel">
+      <h3>Admin Login</h3>
+      <label for="adminEmail">Email-ka maamulka</label><input id="adminEmail" type="email" autocomplete="username" placeholder="Email">
+      <label for="adminPassword">Password</label><input id="adminPassword" type="password" autocomplete="current-password" placeholder="Password">
+      <button class="form-btn" id="loginBtn">Gal Maamulka</button>
+      <p id="authMessage" role="status"></p>
+    </div>
+    <div class="admin-panel hidden" id="adminTools">
+      <h3>Ku dar dukumenti cusub</h3>
+      <label for="docTitle">Magaca dukumentiga</label><input id="docTitle" placeholder="Tusaale: Xeerka ...">
+      <label for="docCategory">Qaybta</label>
+      <select id="docCategory">
+        <option>Dastuurka</option><option>Ciidanka Booliska</option><option>Ciqaabta</option><option>Habka Ciqaabta</option><option>Carruurta</option><option>Shaqaalaha</option><option>Dhulka</option><option>Garsoorka</option><option value="Kale">Xeerarka Kale</option>
+      </select>
+      <label for="pdfFile">Dooro PDF-ga telefoonkaaga</label>
+      <input id="pdfFile" type="file" accept="application/pdf,.pdf">
+      <small id="fileHint">Dooro fayl PDF ah oo ku jira telefoonkaaga.</small>
+      <label for="docUrl">Ama geli PDF link (ikhtiyaari)</label><input id="docUrl" type="url" placeholder="https://.../dukumenti.pdf">
+      <button class="form-btn" id="addDocBtn">Soo geli PDF oo kaydi</button>
+      <button class="form-btn secondary" id="logoutBtn">Ka bax maamulka</button>
+      <p id="adminMessage" role="status"></p>
+    </div>
+  </main>
+</section>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { getFirestore, collection, addDoc, getDocs, query, where, deleteDoc, doc } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+import { getStorage, ref as storageRef, uploadBytes, getDownloadURL } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-storage.js";
+import * as pdfjsLib from "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.mjs";
+pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.mjs";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBlGm3rlZX3xXP4B0SUnfwUzqGxqw8NCmc",
+  authDomain: "kaydka-xeerarka-somaliland.firebaseapp.com",
+  projectId: "kaydka-xeerarka-somaliland",
+  storageBucket: "kaydka-xeerarka-somaliland.firebasestorage.app",
+  messagingSenderId: "436097649909",
+  appId: "1:436097649909:web:0848449e09c0bc5a2a89bc"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const storage = getStorage(app);
+const COLLECTION = "Xeererka";
+
+const categories = [
+  ["Heerka Dastuurka","📘","Dastuurka"],
+  ["Heerka Ciidanka Booliska","👮","Ciidanka Booliska"],
+  ["Heerka Ciqaabta","⚖️","Ciqaabta"],
+  ["Heerka Habka Ciqaabta","📜","Habka Ciqaabta"],
+  ["Heerka Carruurta","🧒","Carruurta"],
+  ["Heerka Shaqaalaha","👷","Shaqaalaha"],
+  ["Heerka Dhulka","🌳","Dhulka"],
+  ["Heerka Garsoorka","🏛️","Garsoorka"],
+  ["Xeerarka Kale","📚","Kale"]
+];
+let allDocs = [];
+let currentCategory = "Dastuurka";
+
+const $ = id => document.getElementById(id);
+function showPage(id){
+  ["homePage","categoriesPage","categoryDetailPage","searchPage","pdfViewerPage","settingsPage","adminPage"].forEach(p=>$(p).classList.toggle("hidden",p!==id));
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function titleOf(d){
+  return d.Cinwaan || d.cinwaan || d.title || d.magac ||
+    (categoryOf(d)==="Dastuurka" ? "Dastuurka Jamhuuriyadda Somaliland" : "Dukumenti");
+}
+function categoryOf(d){return d.Qaybta || d.qaybta || d.category || "Kale";}
+function urlOf(d){
+  return d.pdfUrl || d.PDF || d.pdf || d.link || d.url ||
+    (categoryOf(d)==="Dastuurka" ? "https://raw.githubusercontent.com/mubaarigbidixo143-cyber/kaydka-xeerarka-somaliland/main/1772431097Constitution.pdf" : "");
+}
+function renderCategories(){
+  $("categoryGrid").innerHTML = categories.map(([name,icon,cat])=>`
+    <button class="category" data-category="${cat}">
+      <div class="photo">${icon}</div><div class="cat-name">${name}　›</div>
+    </button>`).join("");
+  document.querySelectorAll("[data-category]").forEach(b=>b.addEventListener("click",()=>openCategory(b.dataset.category)));
+}
+function documentCard(d, id=""){
+  const url=urlOf(d);
+  return `<article class="doc"><strong>${escapeHtml(titleOf(d))}</strong>
+    <small>${escapeHtml(categoryOf(d))}${d.taariikh ? " • "+escapeHtml(d.taariikh) : ""}</small>
+    <div class="doc-actions">${url?`<button type="button" data-open-pdf="${safeUrl(url)}" data-pdf-title="${escapeHtml(titleOf(d))}">Akhriso PDF</button><a href="${safeUrl(url)}" target="_blank" rel="noopener">Ku fur bog cusub</a><a href="${safeUrl(url)}" download>Download</a>`:"<span>PDF link lama gelin</span>"}
+    ${auth.currentUser && id?`<button data-delete="${id}">Tirtir</button>`:""}</div></article>`;
+}
+function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function safeUrl(v){try{const u=new URL(v);return ["http:","https:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
+let activePdf=null, activePdfPage=1, pdfRenderTask=null;
+async function renderPdfPage(){
+  if(!activePdf)return;
+  if(pdfRenderTask){try{pdfRenderTask.cancel()}catch(e){}}
+  const page=await activePdf.getPage(activePdfPage);
+  const canvas=$("pdfCanvas"), context=canvas.getContext("2d");
+  const available=Math.max(260,Math.min($("pdfViewerPage").clientWidth-54,900));
+  const base=page.getViewport({scale:1});
+  const viewport=page.getViewport({scale:available/base.width});
+  const ratio=window.devicePixelRatio||1;
+  canvas.width=Math.floor(viewport.width*ratio);canvas.height=Math.floor(viewport.height*ratio);
+  canvas.style.width=Math.floor(viewport.width)+"px";canvas.style.height=Math.floor(viewport.height)+"px";
+  pdfRenderTask=page.render({canvasContext:context,viewport,transform:ratio!==1?[ratio,0,0,ratio,0,0]:null});
+  await pdfRenderTask.promise;
+  $("pdfPageCount").textContent=`Bogga ${activePdfPage} / ${activePdf.numPages}`;
+  $("pdfPrev").disabled=activePdfPage<=1;$("pdfNext").disabled=activePdfPage>=activePdf.numPages;
+  $("pdfStatus").textContent="PDF-ga si fiican ayuu gudaha app-ka ugu furmay.";
+}
+async function openPdf(url,title){
+  const clean=safeUrl(url);
+  if(clean==="#"){alert("PDF link-gu sax ma aha.");return}
+  $("pdfViewerTitle").textContent=title || "Akhriska PDF";
+  $("openPdfExternal").href=clean;$("downloadPdf").href=clean;
+  $("pdfStatus").textContent="PDF-ga waa la soo dejinayaa...";
+  $("pdfPageCount").textContent="Bogga 0 / 0";
+  $("pdfPrev").disabled=true;$("pdfNext").disabled=true;
+  showPage("pdfViewerPage");
+  try{
+    if(activePdf){try{await activePdf.destroy()}catch(e){} activePdf=null;}
+    activePdf=await pdfjsLib.getDocument({url:clean}).promise;
+    activePdfPage=1;
+    await renderPdfPage();
+  }catch(e){
+    console.error("PDF load failed",e);
+    $("pdfStatus").textContent="PDF-ga gudaha app-ka lagama soo dejin karo. Hubi in link-gu yahay GitHub Raw PDF oo public ah, ama isticmaal Ku fur bog cusub.";
+    $("pdfPageCount").textContent="PDF lama furin";
+  }
+}
+function attachPdfButtons(){
+  document.querySelectorAll("[data-open-pdf]").forEach(b=>b.addEventListener("click",()=>openPdf(b.dataset.openPdf,b.dataset.pdfTitle)));
+}
+function attachDelete(){document.querySelectorAll("[data-delete]").forEach(b=>b.addEventListener("click",async()=>{if(!confirm("Ma hubtaa inaad tirtirayso dukumentigan?"))return;try{await deleteDoc(doc(db,COLLECTION,b.dataset.delete));await loadDocs();openCategory(currentCategory)}catch(e){alert("Tirtiriddu ma suurtagelin: "+e.message)}}))}
+async function loadDocs(){
+  try{
+    const q= query(collection(db,COLLECTION),where("laDaabacay","==",true));
+    const snap=await getDocs(q);
+    allDocs=snap.docs.map(x=>({...x.data(),_id:x.id}));
+    return true;
+  }catch(e){console.error(e);return false}
+}
+function openCategory(cat){
+  currentCategory=cat;$("detailTitle").textContent=cat;
+  const found=allDocs.filter(d=>categoryOf(d).toLowerCase()===cat.toLowerCase());
+  $("categoryDocs").innerHTML=found.length?found.map(d=>documentCard(d,d._id)).join(""):'<div class="empty">Weli dukumenti la daabacay laguma darin qaybtan.</div>';
+  attachDelete();attachPdfButtons();showPage("categoryDetailPage");
+}
+async function runSearch(){
+  const term=$("searchInput").value.trim().toLowerCase();
+  await loadDocs();
+  const found=allDocs.filter(d=>(titleOf(d)+" "+categoryOf(d)).toLowerCase().includes(term));
+  $("searchResults").innerHTML=found.length?found.map(d=>documentCard(d,d._id)).join(""):'<div class="empty">Wax natiijo ah lama helin.</div>';
+  attachDelete();attachPdfButtons();showPage("searchPage");
+}
+renderCategories();
+$("openCategories").onclick=()=>showPage("categoriesPage");
+$("openAdmin").onclick=()=>showPage("adminPage");
+$("settingsBtn").onclick=()=>showPage("settingsPage");
+$("searchBtn").onclick=runSearch;
+$("searchInput").addEventListener("keydown",e=>{if(e.key==="Enter")runSearch()});
+$("constitutionBtn").onclick=()=>openCategory("Dastuurka");
+$("closePdfViewer").onclick=()=>{if(pdfRenderTask){try{pdfRenderTask.cancel()}catch(e){}}showPage("categoryDetailPage");};
+$("pdfPrev").onclick=async()=>{if(activePdf&&activePdfPage>1){activePdfPage--;await renderPdfPage()}};
+$("pdfNext").onclick=async()=>{if(activePdf&&activePdfPage<activePdf.numPages){activePdfPage++;await renderPdfPage()}};
+window.addEventListener("resize",()=>{if(activePdf&&!$("pdfViewerPage").classList.contains("hidden"))renderPdfPage().catch(console.error)});
+document.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>showPage(b.dataset.back));
+$("themeToggle").onclick=()=>document.body.classList.toggle("dark");
+$("lightMode").onclick=()=>document.body.classList.remove("dark");
+$("darkMode").onclick=()=>document.body.classList.add("dark");
+
+$("loginBtn").onclick=async()=>{
+  $("authMessage").textContent="Sug...";
+  try{await signInWithEmailAndPassword(auth,$("adminEmail").value.trim(),$("adminPassword").value);$("authMessage").textContent="Waad gashay."}
+  catch(e){$("authMessage").textContent="Gelitaanku wuu fashilmay. Hubi email-ka iyo password-ka."}
+};
+onAuthStateChanged(auth,user=>{
+  $("loginPanel").classList.toggle("hidden",!!user);
+  $("adminTools").classList.toggle("hidden",!user);
+  if(user) $("authMessage").textContent="Waxaad ku jirtaa maamulka.";
+});
+$("logoutBtn").onclick=()=>signOut(auth);
+$("pdfFile").addEventListener("change",()=>{
+  const f=$("pdfFile").files[0];
+  $("fileHint").textContent=f ? `${f.name} • ${(f.size/1024/1024).toFixed(2)} MB` : "Dooro fayl PDF ah oo ku jira telefoonkaaga.";
+});
+$("addDocBtn").onclick=async()=>{
+  const title=$("docTitle").value.trim();
+  const category=$("docCategory").value;
+  const file=$("pdfFile").files[0];
+  const manualUrl=$("docUrl").value.trim();
+  if(!title){$("adminMessage").textContent="Geli magaca dukumentiga.";return}
+  if(!file&&!manualUrl){$("adminMessage").textContent="Dooro PDF-ga telefoonkaaga ama geli PDF link.";return}
+  if(file && (file.type!=="application/pdf" && !file.name.toLowerCase().endsWith(".pdf"))){
+    $("adminMessage").textContent="Fadlan dooro fayl PDF ah.";return;
+  }
+  if(manualUrl && (!safeUrl(manualUrl)||safeUrl(manualUrl)==="#")){
+    $("adminMessage").textContent="PDF link-gu ma aha URL sax ah.";return;
+  }
+  if(!auth.currentUser){$("adminMessage").textContent="Marka hore gal maamulka.";return}
+  const btn=$("addDocBtn");
+  btn.disabled=true;
+  btn.textContent="PDF-ga waa la gelinayaa...";
+  try{
+    let pdfUrl=manualUrl;
+    let storagePath="";
+    if(file){
+      const safeName=file.name.replace(/[^a-zA-Z0-9._-]/g,"_");
+      storagePath=`xeerarka/${Date.now()}_${safeName}`;
+      const fileRef=storageRef(storage,storagePath);
+      const uploaded=await uploadBytes(fileRef,file,{contentType:"application/pdf"});
+      pdfUrl=await getDownloadURL(uploaded.ref);
+    }
+    await addDoc(collection(db,COLLECTION),{
+      Cinwaan:title,
+      Qaybta:category,
+      pdfUrl,
+      storagePath,
+      laDaabacay:true,
+      taariikh:new Date().toLocaleDateString("so-SO"),
+      laKudaray:auth.currentUser.uid
+    });
+    $("adminMessage").textContent="Waa lagu guulaystay! Dukumentiga iyo PDF-ga waa la kaydiyey.";
+    $("docTitle").value="";
+    $("docUrl").value="";
+    $("pdfFile").value="";
+    $("fileHint").textContent="Dooro fayl PDF ah oo ku jira telefoonkaaga.";
+    await loadDocs();
+  }catch(e){
+    console.error(e);
+    $("adminMessage").textContent="Gelinta PDF-ga way fashilantay. Hubi in Firebase Storage la hawlgeliyey iyo Storage Rules-ka maamulka. Faahfaahin: "+e.message;
+  }finally{
+    btn.disabled=false;
+    btn.textContent="Soo geli PDF oo kaydi";
+  }
+};
+await loadDocs();
+</script>
+</body>
+</html>
